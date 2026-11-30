@@ -35,6 +35,18 @@
 <audio id="bgMusic" loop>
   <source src="assets/audio.mp3" type="audio/mpeg">
 </audio>
+<button id="musicBtn" type="button" aria-label="Play music" aria-pressed="false" title="Toggle music">
+  <svg class="ic-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+  </svg>
+  <svg class="ic-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+    <line x1="23" y1="9" x2="17" y2="15"/>
+    <line x1="17" y1="9" x2="23" y2="15"/>
+  </svg>
+</button>
 
 <div id="env" role="button" tabindex="0" aria-label="Open invitation">
   <h1 class="script" data-names>Rita & Mohammed Adel</h1>
@@ -49,7 +61,7 @@
   <h1 class="script" style="font-size:clamp(2.2rem,10vw,3.2rem);line-height:1.2;margin-bottom:24px">Mohammed Adel</h1>
   <p class="caps hosts-l">Invited by her parents</p>
   <p class="hosts">Mr Amar Lal &amp; Mrs Roshni Amar Lal</p>
-  <p class="msg inv" style="max-width:420px">Mr Amar Lal and Mrs Roshni Amar Lal cordially invite your esteemed presence with family on the auspicious occasion of the wedding of their beloved daughter, Rita, with Mohammed Adel.</p>
+  <p class="msg inv" style="max-width:420px">Cordially invite your esteemed presence with family on the auspicious occasion of the wedding of their beloved daughter, Rita, with Mohammed Adel.</p>
   <div class="meta caps" style="text-align:center;line-height:1.9"><span data-date>Nikah &middot; <span style="color:var(--gold);font-weight:700;font-size:1.8em;display:inline-block">Sunday, 20 December 2026</span> &middot; 11:30 AM</span><br>Kodungallur</div>
 </section>
 
@@ -66,9 +78,9 @@
   <div class="in">
     <h3>NIKAH INFO</h3>
     <div class="tiny">The Nikah will take place on:</div>
-    <div class="when"><div class="m">11:30 AM<br>SUNDAY</div><div class="d">20</div><div class="bar"></div><div class="m">DECEMBER<br>2026</div></div>
+    <div class="when"><div class="m">SUNDAY</div><div class="d">20</div><div class="bar"></div><div class="m">DECEMBER<br>2026</div></div>
     <div class="tiny" style="margin-top:6px">1448 Rajab 10</div>
-    <div class="lbl">Nikah</div><div class="big">11:30 AM</div>
+    <div class="big">11:30 AM</div>
     <div class="lbl">Countdown</div><div id="cd2">--</div>
     <div class="cal"><h4>December 2026</h4><div class="g" id="calg"></div></div>
     <a class="addcal" id="addcal" target="_blank" rel="noopener" href="#">Add to Calendar</a>
@@ -97,8 +109,8 @@
       <h4>Mohammed Adel</h4><div class="ln"></div>
       <p>Son of<br>Mr Muthalib S. &amp;<br>Mrs Mansoora V. K.</p>
       <p>Mansu Mansion,<br>Opp. Al-Haramain English School,<br>Puthiyangadi, Kozhikode - 5</p>
-      <p>Grand S/o:<br>Late P.P. Hamza Haji &amp; Late S. Kadeeja</p>
-      <p>Late V.K. Khairunnisa &amp;<br>Late P.P. Abdul Khader</p>
+      <!-- <p>Grand S/o:<br>Late P.P. Hamza Haji &amp; Late S. Kadeeja</p> -->
+      <!-- <p>Late V.K. Khairunnisa &amp;<br>Late P.P. Abdul Khader</p> -->
     </div>
   </div>
 </section>
@@ -114,30 +126,57 @@
   </div>
 </section> -->
 
-<section class="dark" style="max-width:none">
-  <div style="max-width:480px;margin:0 auto">
-    <h2 class="script fade">The Venue</h2>
+<section class="light venues" style="max-width:none">
+  <div class="venues-in">
+    <h2 class="script fade" style="margin-top:0;margin-bottom:28px">Celebration Details</h2>
 
-    <h3 class="script ovh fade">Mehendi Function</h3>
-    <p class="caps fade" style="color:var(--gold)">Mehendi function of Rita</p>
-    <div class="ov map fade"><img src="assets/mehendi.png" alt="Map of Kbees Durbar Convention Centre, Kavilkadavu, Kodungallur"></div>
-    <div class="ven fade">Kbees Durbar Convention Centre</div>
-    <p class="msg fade" style="color:var(--beige)">Kavilkadavu, Kodungallur<br>Friday, 18 December 2026<br>6:00 PM</p>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kbees%20Durbar%20Convention%20Centre%20Kavilkadavu%20Kodungallur" target="_blank" rel="noopener">View Location</a>
-    <br><a class="btn" id="addmehendi" target="_blank" rel="noopener" href="#">Add Mehendi to Calendar</a>
+    <article class="ev fade">
+      <div class="ev-date"><b>18</b><span>Dec</span></div>
+      <div class="ev-body">
+        <h3 class="ev-title">Mehendi Function</h3>
+        <p class="ev-sub">Mehendi function of Rita</p>
+        <p class="ev-time">Friday, 6:00 PM</p>
+        <p class="ev-ven">Kbees Durbar Convention Centre</p>
+        <p class="ev-loc">Kavilkadavu, Kodungallur</p>
+        <div class="ev-map"><img src="assets/mehendi.png" alt="Map of Kbees Durbar Convention Centre, Kavilkadavu, Kodungallur"></div>
+        <div class="ev-acts">
+          <a class="pill primary" href="https://www.google.com/maps/search/?api=1&query=Kbees%20Durbar%20Convention%20Centre%20Kavilkadavu%20Kodungallur" target="_blank" rel="noopener">View location</a>
+          <a class="pill outline" id="addmehendi" target="_blank" rel="noopener" href="#">Add to calendar</a>
+        </div>
+      </div>
+    </article>
 
-    <h3 class="script ovh fade" style="margin-top:56px">Nikah</h3>
-    <div class="ov map fade"><img src="assets/map-nikah.jpg" alt="Map of Cosmopolitan Convention Centre, Eriyad, Kodungallur"></div>
-    <div class="ven fade">Cosmopolitan Convention Centre</div>
-    <p class="msg fade" style="color:var(--beige)">Eriyad, Kodungallur<br>Sunday, 20 December 2026<br>11:30 AM &middot; 1448 Rajab 10</p>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cosmopolitan%20Convention%20Centre%20Eriyad%20Kodungallur" target="_blank" rel="noopener">View Location</a>
+    <article class="ev fade">
+      <div class="ev-date"><b>20</b><span>Dec</span></div>
+      <div class="ev-body">
+        <h3 class="ev-title">Nikah</h3>
+        <p class="ev-time">Sunday, 11:30 AM</p>
+        <p class="ev-hijri">10 Rajab 1448</p>
+        <p class="ev-ven">Cosmopolitan Convention Centre</p>
+        <p class="ev-loc">Eriyad, Kodungallur</p>
+        <div class="ev-map"><img src="assets/map-nikah.jpg" alt="Map of Cosmopolitan Convention Centre, Eriyad, Kodungallur"></div>
+        <div class="ev-acts">
+          <a class="pill primary" href="https://www.google.com/maps/search/?api=1&query=Cosmopolitan%20Convention%20Centre%20Eriyad%20Kodungallur" target="_blank" rel="noopener">View location</a>
+          <a class="pill outline" id="addnikah" target="_blank" rel="noopener" href="#">Add to calendar</a>
+        </div>
+      </div>
+    </article>
 
-    <h3 class="script ovh fade" style="margin-top:56px">Reception</h3>
-    <div class="ov map fade"><img src="assets/map-reception.jpg" alt="Map of Eventza Convention Centre, Ulliyeri, Kozhikode"></div>
-    <div class="ven fade">Eventza Convention Centre</div>
-    <p class="msg fade" style="color:var(--beige)">MDIT Engineering College Road,<br>Ulliyeri, Kozhikode, Kerala – 673323<br>Tuesday, 22 December 2026<br>11:30 AM – 2:30 PM &middot; 1448 Rajab 12</p>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Eventza%20Convention%20Centre%20MDIT%20Engineering%20College%20Road%20Ulliyeri%20Kozhikode" target="_blank" rel="noopener">View Location</a>
-    <br><a class="btn" id="addrec" target="_blank" rel="noopener" href="#">Add Reception to Calendar</a>
+    <article class="ev fade">
+      <div class="ev-date"><b>22</b><span>Dec</span></div>
+      <div class="ev-body">
+        <h3 class="ev-title">Reception</h3>
+        <p class="ev-time">Tuesday, 11:30 AM – 2:30 PM</p>
+        <p class="ev-hijri">12 Rajab 1448</p>
+        <p class="ev-ven">Eventza Convention Centre</p>
+        <p class="ev-loc">MDIT Engineering College Road,<br>Ulliyeri, Kozhikode, Kerala – 673323</p>
+        <div class="ev-map"><img src="assets/map-reception.jpg" alt="Map of Eventza Convention Centre, Ulliyeri, Kozhikode"></div>
+        <div class="ev-acts">
+          <a class="pill primary" href="https://www.google.com/maps/search/?api=1&query=Eventza%20Convention%20Centre%20MDIT%20Engineering%20College%20Road%20Ulliyeri%20Kozhikode" target="_blank" rel="noopener">View location</a>
+          <a class="pill outline" id="addrec" target="_blank" rel="noopener" href="#">Add to calendar</a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -164,10 +203,11 @@
 </section>
 
 <footer class="dark">
+  <p class="msg fade" style="max-width:420px;margin:0 auto 22px;color:var(--beige)">As we begin our journey together, we’d love for you to celebrate with us. Your presence means the world to us. Let’s celebrate love, laughter, and happily ever after!</p>
   <p class="caps" style="color:var(--beige)">With Love,</p>
   <h2 class="script" data-names>Rita &amp; Mohammed Adel</h2>
-  <p class="caps fcer">Nikah ceremony</p>
-  <p class="fdate">20 December 2026</p>
+  <!-- <p class="caps fcer">Nikah ceremony</p>
+  <p class="fdate">20 December 2026</p> -->
   <!-- <p class="fbless">With Love and Blessings from Our Beloved<br>Families &amp; Friends</p> -->
   <div class="sol fade">
     <p class="caps">Your Presence Is Solicited By</p>

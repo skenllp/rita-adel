@@ -152,3 +152,36 @@ footer h2{font-size:2.3rem}
 .ovh{font-size:1.8rem;margin:0 0 4px;color:var(--ivory)}
 .ov.map{width:100%;aspect-ratio:auto;display:block;border-width:10px;background:var(--beige)}
 .ov.map img{width:100%;height:auto;display:block}
+
+/* celebration details timeline */
+.venues{padding:56px 22px}
+.venues-in{max-width:480px;margin:0 auto;text-align:left}
+.venues-in h2.script{text-align:center;color:var(--brown)}
+.ev{display:flex;gap:18px;align-items:flex-start;padding:28px 0;border-top:1px solid var(--taupe)}
+.ev:first-of-type{border-top:0;padding-top:8px}
+.ev-date{flex:0 0 56px;text-align:center;font-family:var(--head);color:var(--gold)}
+.ev-date b{display:block;font-size:2.3rem;line-height:1;font-weight:600}
+.ev-date span{display:block;font-size:.95rem;margin-top:4px;color:var(--brown2)}
+.ev-body{flex:1;min-width:0}
+.ev-title{font-family:var(--head);font-size:1.45rem;font-weight:600;color:var(--ink);line-height:1.2}
+.ev-sub{font-style:italic;font-size:1.05rem;color:var(--brown2);margin-top:4px}
+.ev-time{font-weight:600;font-size:1.08rem;color:var(--ink);margin-top:10px}
+.ev-hijri{font-size:.98rem;color:var(--brown2);margin-top:2px}
+.ev-ven{font-weight:600;font-size:1.08rem;color:var(--ink);margin-top:12px}
+.ev-loc{font-size:1.02rem;line-height:1.45;color:var(--brown2);margin-top:2px}
+.ev-map{margin-top:14px;border-radius:12px;overflow:hidden;border:1px solid var(--taupe);background:var(--beige);box-shadow:0 4px 14px #3b24171a}
+.ev-map img{width:100%;height:auto;display:block}
+.ev-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{display:inline-flex;align-items:center;justify-content:center;padding:9px 20px;border-radius:999px;font-family:var(--head);font-size:.86rem;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:transform .15s,background .2s,color .2s}
+.pill:hover{transform:translateY(-1px)}
+.pill.primary{background:var(--brown);color:var(--ivory);border:1px solid var(--brown)}
+.pill.outline{background:transparent;color:var(--brown);border:1px solid var(--brown)}
+
+/* music toggle */
+#musicBtn{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:46px;height:46px;margin:0;padding:0;border-radius:50%;display:grid;place-items:center;background:rgba(74,47,31,.88);color:var(--beige);border:1px solid var(--gold);box-shadow:0 4px 14px rgba(0,0,0,.35);backdrop-filter:blur(6px);transition:transform .2s,background .2s,color .2s}
+#musicBtn:hover{transform:scale(1.06);background:var(--brown)}
+#musicBtn .ic-on{display:none}
+#musicBtn .ic-off{display:block}
+#musicBtn.playing{color:var(--gold)}
+#musicBtn.playing .ic-on{display:block}
+#musicBtn.playing .ic-off{display:none}
