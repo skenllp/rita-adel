@@ -30,10 +30,11 @@ background:#5d3a24 url("assets/cover.jpg") center 55%/cover no-repeat}
 p.msg{font-style:italic;font-size:1.12rem;line-height:1.6}
 h2.script{font-size:2.6rem;margin:26px 0 8px;line-height:1.1}
 /* countdown */
-.cd{display:flex;justify-content:center;gap:10px;font-size:2.4rem;margin-top:8px}
-.cd b{font-weight:600;display:block;min-width:2ch}
-.cd small{display:block;font-size:.62rem;letter-spacing:.2em;margin-top:4px;opacity:.8}
-.cd i{font-style:normal;opacity:.6}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.cd>div{width:68px;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--beige);border:1px solid var(--gold);border-radius:10px;box-shadow:0 4px 12px #3b24171a}
+.cd b{font-family:var(--head);font-size:1.75rem;line-height:1;font-weight:600;display:block;color:var(--ink)}
+.cd small{display:block;font-size:.55rem;letter-spacing:.14em;margin-top:6px;color:var(--brown2)}
+.cd i{display:none}
 /* rsvp */
 .rsvp{background:#3d2518 radial-gradient(circle at 50% 0,#5d3f2b,#3d2518)}
 .rsvp .env{width:min(86%,320px);margin:0 auto 26px;aspect-ratio:1.5;background:var(--beige);position:relative;border-radius:4px;overflow:hidden;box-shadow:0 10px 24px #0007}
