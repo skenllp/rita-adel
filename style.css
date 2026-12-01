@@ -46,7 +46,7 @@ p.msg{font-style:italic;font-size:1.12rem;line-height:1.6}
 h2.script{font-size:2.6rem;margin:26px 0 8px;line-height:1.1}
 /* welcome arch */
 .welcome{max-width:none;padding:62px 26px}
-.wquote{font-family:var(--head);font-size:1.3rem;line-height:1.5;color:var(--ink);margin:14px auto 0;max-width:360px}
+.wquote{font-family:var(--head);font-size:1.12rem;line-height:1.6;color:var(--ink);margin:14px auto 0;max-width:420px}
 .wcite{font-style:italic;font-size:.98rem;color:var(--brown2);margin-top:10px}
 .arch{width:min(82%,270px);margin:30px auto;padding:42px 22px 34px;border-radius:150px 150px 8px 8px;background:linear-gradient(180deg,#fbf7ef,#efe4d2);border:1px solid rgba(197,161,90,.55);outline:1px solid rgba(197,161,90,.35);outline-offset:-7px;box-shadow:0 10px 26px #3b241714}
 .arch-star{color:var(--gold);display:block;margin:0 auto 20px}
