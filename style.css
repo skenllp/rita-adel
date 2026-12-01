@@ -20,9 +20,24 @@ background:#5d3a24 url("assets/cover.jpg") center 55%/cover no-repeat}
 #env.open .flap{transform:rotateX(180deg)}
 #env.open{transform:translateY(-100%);opacity:0;pointer-events:none}
 /* hero */
-.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(rgba(46,28,18,.55),rgba(46,28,18,.7)),url("assets/hero-bg.jpg") center/cover no-repeat}
-.heart{width:min(86vw,380px);filter:drop-shadow(0 8px 16px #0006)}
-.hero .meta{margin-top:22px;color:var(--beige)}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:42px 24px;background:linear-gradient(rgba(46,28,18,.62),rgba(46,28,18,.78)),url("assets/hero-bg.jpg") center/cover no-repeat}
+.bismillah{font-size:1.35rem;color:var(--gold);margin-bottom:14px;letter-spacing:0}
+.hero .hosts{font-family:var(--head);font-size:1.15rem;line-height:1.5;letter-spacing:.03em;color:var(--ivory);margin:0 0 12px}
+.hero .inv-line{max-width:360px;font-size:.66rem;line-height:1.75;letter-spacing:.2em;color:var(--beige);margin:0 auto 18px}
+.hero-names{font-size:clamp(2.15rem,9vw,3rem);line-height:1.15;color:var(--gold);margin:0 0 18px}
+.hero-names .amp{display:block;font-size:1.45rem;margin:4px 0;color:var(--beige)}
+.hero-pill{display:inline-block;padding:8px 28px;border-radius:999px;background:var(--gold);color:var(--ink);font-family:var(--head);font-size:.76rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.hero-div{display:flex;align-items:center;justify-content:center;gap:10px;width:180px;margin:18px auto}
+.hero-div span{flex:1;height:1px;background:var(--gold);opacity:.55}
+.hero-div i{font-style:normal;font-size:.7rem;color:var(--gold);line-height:1}
+.hero-when{text-align:center}
+.hero-day{font-family:var(--head);font-size:.92rem;letter-spacing:.22em;color:var(--beige)}
+.hero-date{font-family:var(--head);font-size:1.25rem;letter-spacing:.14em;color:var(--gold);margin-top:4px;font-weight:600}
+.hero-time{font-family:var(--head);font-size:1.45rem;font-weight:600;color:var(--ivory);margin-top:10px;letter-spacing:.04em}
+.hero-ven{font-family:var(--head);font-size:.88rem;letter-spacing:.16em;text-transform:uppercase;color:var(--beige);margin-top:10px}
+.hero-loc{font-size:1rem;color:var(--taupe);margin-top:3px;font-style:italic}
+.hero-down{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);margin-top:6px;text-decoration:none;transition:transform .2s,background .2s}
+.hero-down:hover{transform:translateY(2px);background:rgba(197,161,90,.15)}
 /* photo */
 .frame{width:min(78%,300px);aspect-ratio:1;margin:0 auto 34px;padding:12px;background:#fbf7ef;box-shadow:0 0 0 1px #c9b48e,0 8px 22px #3b241733}
 .frame div{width:100%;height:100%;background:linear-gradient(135deg,#6a4830,#3d2518);display:grid;place-items:center;color:var(--beige);font-style:italic;padding:14px;font-size:1rem}
@@ -82,11 +97,15 @@ footer{background:linear-gradient(rgba(46,28,18,.6),rgba(46,28,18,.8)),url("asse
 .addcal{display:inline-block;margin-top:24px;padding:11px 24px;background:var(--beige);color:var(--brown);border-radius:10px;font-weight:600;letter-spacing:.08em;text-decoration:none;box-shadow:0 4px 12px #0005;transition:transform .2s,background .2s}
 .addcal:hover{background:var(--ivory);transform:translateY(-2px)}
 /* families */
-.fgrid{display:grid;gap:22px;margin-top:22px}
-.fbox{background:var(--beige);border:1px solid var(--taupe);border-radius:22px;padding:30px 22px;text-align:center;color:var(--ink);box-shadow:0 8px 24px #0004}
-.fbox h4{font-family:'Pinyon Script',cursive;font-weight:400;font-size:2.1rem;color:var(--brown2)}
-.fbox .ln{width:60px;height:1px;background:var(--gold);margin:8px auto 14px}
-.fbox p{font-size:1.05rem;line-height:1.5;margin:10px 0;font-style:italic}
+.fgrid{display:grid;gap:20px;margin-top:0}
+.fcard{border:1px solid rgba(197,161,90,.55);border-radius:16px;padding:28px 22px;text-align:center;color:var(--ivory);background:transparent}
+.fcard.tinted{background:rgba(234,217,192,.1);border-color:rgba(197,161,90,.4)}
+.fcard-role{color:var(--gold);font-size:.72rem;letter-spacing:.22em;margin:0}
+.fcard-by{font-size:.98rem;color:var(--taupe);margin-top:10px}
+.fcard-title{font-family:var(--head);font-weight:400;font-size:1.45rem;line-height:1.35;color:var(--ivory);margin:10px 0 12px}
+.fcard-addr{font-size:1rem;line-height:1.55;color:var(--beige);margin:6px 0}
+.fcard-rule{height:1px;background:rgba(197,161,90,.35);margin:18px auto 16px}
+.fcard-grand{font-style:italic;font-size:.95rem;line-height:1.55;color:var(--taupe);margin:0}
 /* gallery */
 .gal{background:var(--beige);color:var(--ink);padding:56px 26px}
 .pol{width:min(82%,320px);margin:20px auto 0;padding:12px 12px 42px;background:#fbf7ef;box-shadow:0 10px 24px #3b241733,0 0 0 1px #c9b48e;transform:rotate(-2deg)}
@@ -134,10 +153,6 @@ footer h2{font-size:2.3rem}
 .info h3,.dress h3,.wcard h3{font-family:var(--head);font-style:normal;font-weight:600;letter-spacing:.14em}
 
 /* ===== additions for Mohammed Adel & Rita (uses template palette/fonts only) ===== */
-.mono{width:74px;height:74px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;margin:0 auto 26px;font-family:var(--head);font-style:italic;font-size:1.6rem;letter-spacing:.08em;color:var(--gold)}
-.hero .hosts-l{color:var(--beige);font-size:.72rem}
-.hero .hosts{font-family:var(--head);font-size:1.15rem;letter-spacing:.06em;margin:8px 0 6px;color:var(--ivory)}
-.hero .inv{color:var(--beige);max-width:340px;margin:0 auto 4px;font-size:1.05rem}
 .ov .ovt{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px}
 .ov .ovt .script{font-size:2.3rem;line-height:1.1;color:var(--ivory)}
 .ov .ovt small{font-size:.7rem;font-style:normal;color:var(--beige)}
