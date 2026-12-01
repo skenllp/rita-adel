@@ -61,7 +61,7 @@ var DATE_TEXT = "";
 
   (function(){
     var g=document.getElementById("calg"),H="";
-    ["Su","Mo","Tu","We","Th","Fr","Sa"].forEach(function(d){H+='<div class="h">'+d+'</div>'});
+    ["S","M","T","W","T","F","S"].forEach(function(d){H+='<div class="h">'+d+'</div>'});
     var first=new Date(2026,11,1).getDay(),n=31;
     for(var i=0;i<first;i++)H+='<div></div>';
     for(var d=1;d<=n;d++)H+='<div><div class="x'+(d===20?' on':'')+'">'+d+'</div></div>';
@@ -74,8 +74,10 @@ var DATE_TEXT = "";
     document.getElementById("addrec").href=gcal("Reception – "+names,"20261222T060000Z","20261222T090000Z","Eventza Convention Centre, MDIT Engineering College Road, Ulliyeri, Kozhikode, Kerala 673323");
     var adddisco=document.getElementById("adddisco"); if(adddisco) adddisco.href=gcal("Disco Night – "+names,"20261218T113000Z","20261218T153000Z","Eventza Convention, Ulliyeri, Kozhikode");
     var c2=document.getElementById("cd2");
-    function t2(){var d=new Date(WEDDING)-new Date();if(d<0)d=0;c2.innerHTML=Math.floor(d/864e5)+" days "+Math.floor(d/36e5)%24+" hours "+Math.floor(d/6e4)%60+" min <span class=\"sec\">"+Math.floor(d/1e3)%60+" sec</span>"}
-    t2();setInterval(t2,1000);
+    if(c2){
+      function t2(){var d=new Date(WEDDING)-new Date();if(d<0)d=0;c2.innerHTML=Math.floor(d/864e5)+" days "+Math.floor(d/36e5)%24+" hours "+Math.floor(d/6e4)%60+" min <span class=\"sec\">"+Math.floor(d/1e3)%60+" sec</span>"}
+      t2();setInterval(t2,1000);
+    }
   })();
   var wl=document.getElementById("wl"), db=null, LK="wishes_local";
   function show(items){wl.innerHTML="";items.forEach(function(w){var d=document.createElement("div");d.className="wish";var b=document.createElement("b");b.textContent=w.name;var p=document.createElement("p");p.textContent=w.msg;d.appendChild(b);d.appendChild(p);wl.appendChild(d)})}
